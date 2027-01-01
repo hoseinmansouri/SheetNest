@@ -13,7 +13,7 @@ Download the Windows installer from GitHub Releases or use the official ZIP down
 If you downloaded the ZIP, extract it first. Run the setup file and follow the installer prompts.
 Open SheetNest and choose a sheet size, a roll, or a lithography project.
 SheetNest runs on 64-bit Windows 10 and 11. It offers English and Persian interfaces and a 7-day trial. Initial activation requires an internet connection.
-Version 3.7.3
+Version 3.7.4
 The Windows shortcuts, launcher icon, and taskbar identity now use the current SheetNest branding. The Start menu shortcut and the running app share the same taskbar identity, so Windows can group them under one icon.
 Official website
 SheetNest is developed by Hosein Mansouri at DesignDrop Studio.
